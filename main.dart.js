@@ -50849,7 +50849,7 @@ s=6
 return A.u(o.d.a.gcC().vW(),$async$A8)
 case 6:o.e=""
 o.z="Link Send Success"
-o.y=!0
+o.y=!1
 q=1
 s=5
 break
@@ -51070,7 +51070,7 @@ break
 case 5:return A.q(null,r)
 case 1:return A.p(p.at(-1),r)}})
 return A.r($async$vi,r)},
-I(a){var s,r,q=this,p=null,o="mainBold",n=$.oQ(),m=A.p_(p,$.fU(),!0,p,p,p,p,A.aa("Create Account",p,p,p,A.a6(p,p,B.h,p,p,p,p,p,"mainExtraBold",p,p,25,p,p,B.A,p,p,!0,p,p,p,p,p,p,p,p),p,p)),l=A.Pe(p,p,A.avh(A.afv(A.a94(A.lN("icons/signin.png",p,175,p)),A.dM(0,0,600,0)),B.cF),p,p,p,p,p,p,p,p,p),k=A.Pe(p,p,A.avh(A.afv(A.a94(A.aa("Wellcome To Copy...",p,p,p,A.a6(p,p,B.h,p,p,p,p,p,o,p,p,30,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p)),A.dM(0,0,600,0)),B.cF),p,p,p,p,p,p,p,p,p),j=A.dN(B.lh,B.n,p,p),i=A.a6(p,p,B.h,p,p,p,p,p,p,p,p,16,p,p,B.A,p,p,!0,p,p,p,p,p,p,p,p),h=A.a6(p,p,B.h,p,p,p,p,p,p,p,p,16,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),g=A.bg(15),f=$.jk()
+I(a){var s,r,q=this,p=null,o="mainBold",n=$.oQ(),m=A.p_(p,$.fU(),!0,p,p,p,B.I,A.aa("Create Account",p,p,p,A.a6(p,p,B.h,p,p,p,p,p,"mainExtraBold",p,p,25,p,p,B.A,p,p,!0,p,p,p,p,p,p,p,p),p,p)),l=A.Pe(p,p,A.avh(A.afv(A.a94(A.lN("icons/signin.png",p,175,p)),A.dM(0,0,600,0)),B.cF),p,p,p,p,p,p,p,p,p),k=A.Pe(p,p,A.avh(A.afv(A.a94(A.aa("Wellcome To Copy...",p,p,p,A.a6(p,p,B.h,p,p,p,p,p,o,p,p,30,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),p,p)),A.dM(0,0,600,0)),B.cF),p,p,p,p,p,p,p,p,p),j=A.dN(B.lh,B.n,p,p),i=A.a6(p,p,B.h,p,p,p,p,p,p,p,p,16,p,p,B.A,p,p,!0,p,p,p,p,p,p,p,p),h=A.a6(p,p,B.h,p,p,p,p,p,p,p,p,16,p,p,p,p,p,!0,p,p,p,p,p,p,p,p),g=A.bg(15),f=$.jk()
 j=A.kW(q.r,A.jz(p,p,p,p,p,p,p,p,!0,new A.cw(4,g,new A.aA(f,1,B.o,-1)),p,p,p,p,p,B.l,!0,p,p,p,p,new A.cw(4,A.bg(15),new A.aA(f,2,B.o,-1)),p,p,p,h,p,p,p,p,p,p,p,p,p,p,p,p,p,i,"Email",!0,!0,!1,p,new A.aD(B.at,j,p),p,p,p,p,p,p,p,p,p,p,p,p),p,p,1,p)
 i=A.dN(B.pv,B.n,p,p)
 h=A.a6(p,p,B.h,p,p,p,p,p,p,p,p,16,p,p,B.A,p,p,!0,p,p,p,p,p,p,p,p)
