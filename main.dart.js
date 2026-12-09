@@ -8459,7 +8459,7 @@ DL:function DL(){},
 a9i(){var s=0,r=A.t(t.Q6),q,p=2,o=[],n,m,l,k,j,i,h,g,f,e
 var $async$a9i=A.o(function(a,b){if(a===1){o.push(b)
 s=p}for(;;)switch(s){case 0:h=A.aYS()
-g=A.eh("http://localhost:5000/mobile/print-combinations",0,null)
+g=A.eh("https://2ow6bsq1m3.execute-api.ap-south-1.amazonaws.com/v1/api/mobile/print-combinations",0,null)
 f=A.V(["shopId",$.Du,"userId",$.xA],t.N,t.z)
 p=4
 k=$.th
@@ -8510,7 +8510,7 @@ a9p(){var s=0,r=A.t(t.gS),q,p=2,o=[],n,m,l,k,j,i,h,g,f,e,d
 var $async$a9p=A.o(function(a,b){if(a===1){o.push(b)
 s=p}for(;;)switch(s){case 0:h=t.ny
 g=new A.GK(A.b([],h),A.b([],h))
-f=A.eh("http://localhost:5000/shop/get-shop-print-price",0,null)
+f=A.eh("https://2ow6bsq1m3.execute-api.ap-south-1.amazonaws.com/v1/api/shop/get-shop-print-price",0,null)
 e=$.Du
 e.toString
 n=A.V(["shopId",e],t.N,t.z)
@@ -8555,7 +8555,7 @@ b6H(a){var s=0,r=A.t(t.y),q,p=2,o=[],n,m,l,k,j,i,h
 var $async$a9h=A.o(function(b,c){if(b===1){o.push(c)
 s=p}for(;;)switch(s){case 0:A.er("=======================================")
 n=!1
-m=A.eh("http://localhost:5000/mobile/create-user",0,null)
+m=A.eh("https://2ow6bsq1m3.execute-api.ap-south-1.amazonaws.com/v1/api/mobile/create-user",0,null)
 p=4
 j=$.th
 s=7
@@ -8589,7 +8589,7 @@ a4=A.v(a3,t.H3)
 a5=t.z
 a6=A.v(a3,a5)
 p=4
-n=A.eh("http://localhost:5000/mobile/place-pre-url-order",0,null)
+n=A.eh("https://2ow6bsq1m3.execute-api.ap-south-1.amazonaws.com/v1/api/mobile/place-pre-url-order",0,null)
 i=B.c.bs(a8.z.a.a)
 h=B.c.bs(a8.Q.a.a)
 g=$.xA
@@ -8639,7 +8639,7 @@ k=t.z
 j=A.v(l,k)
 if(d.toLowerCase()==="failed")j=A.V(["id",a.bQ(0),"orderId",b,"paymentState",d,"paymentFailedDescription",c.h(0,"description")],l,k)
 else j=A.V(["id",a.bQ(0),"orderId",b,"paymentState",d,"paymentId",c.h(0,"razorpay_payment_id"),"razorpay_signature",c.h(0,"razorpaySignature")],l,k)
-o=A.eh("http://localhost:5000/mobile/update-payment-state",0,null)
+o=A.eh("https://2ow6bsq1m3.execute-api.ap-south-1.amazonaws.com/v1/api/mobile/update-payment-state",0,null)
 q=3
 s=6
 return A.u(A.wG(o,B.aa.kk(j,null),$.th),$async$Pp)
@@ -8662,7 +8662,7 @@ Po(){var s=0,r=A.t(t.xh),q,p=2,o=[],n,m,l,k,j,i,h,g,f,e,d,c
 var $async$Po=A.o(function(a,b){if(a===1){o.push(b)
 s=p}for(;;)switch(s){case 0:d=A.b([],t.Ac)
 p=4
-n=A.eh("http://localhost:5000/shop/get-shop-details",0,null)
+n=A.eh("https://2ow6bsq1m3.execute-api.ap-south-1.amazonaws.com/v1/api/shop/get-shop-details",0,null)
 g=$.xA
 g.toString
 m=A.V(["userId",g],t.N,t.z)
@@ -8715,7 +8715,7 @@ s=p}for(;;)switch(s){case 0:a2=t.N
 a3=A.v(a2,t.H3)
 a4=t.z
 p=4
-n=A.eh("http://localhost:5000/orders/share-order",0,null)
+n=A.eh("https://2ow6bsq1m3.execute-api.ap-south-1.amazonaws.com/v1/api/orders/share-order",0,null)
 i=B.c.bs(a6.z.a.a)
 h=B.c.bs(a6.Q.a.a)
 g=$.xA
@@ -8759,7 +8759,7 @@ s=p}for(;;)switch(s){case 0:e={}
 d=A.b([],t.Aq)
 e.a=d
 p=4
-n=A.eh("http://localhost:5000/mobile/recent-orders",0,null)
+n=A.eh("https://2ow6bsq1m3.execute-api.ap-south-1.amazonaws.com/v1/api/mobile/recent-orders",0,null)
 i=$.th
 s=7
 return A.u(A.wG(n,B.aa.kk(A.V(["id",$.TB],t.N,t.S),null),i),$async$Pn)
@@ -33381,7 +33381,7 @@ var $async$akO=A.o(function(a,b){if(a===1){p.push(b)
 s=q}for(;;)switch(s){case 0:j=$.dE
 i=(j==null?$.dE=$.iA():j).iV("[DEFAULT]")
 A.dJ(i,$.hB(),!0)
-o=A.eh("http://localhost:5000/mobile/get-user/"+A.ky(new A.fq(i)).gcJ().a.c.a.a,0,null)
+o=A.eh("https://2ow6bsq1m3.execute-api.ap-south-1.amazonaws.com/v1/api/mobile/get-user/"+A.ky(new A.fq(i)).gcJ().a.c.a.a,0,null)
 q=3
 s=6
 return A.u(A.bjx(o),$async$akO)
